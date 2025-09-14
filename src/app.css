@@ -1,0 +1,20 @@
+
+.btn-login {
+  @apply py-1 px-3 border border-[#7f985f] rounded text-[#567a4a] bg-[#f0f8ca] hover:bg-[#7f985f] hover:text-[#f0f8ca];
+}
+
+.btn-join {
+  @apply py-1 px-3 border border-[#7f985f] rounded text-[#567a4a] bg-[#f0f8ca] hover:bg-[#7f985f] hover:text-[#f0f8ca];
+}
+
+.header2 {
+  @apply bg-[#7f985f] text-white font-bold p-2 rounded;
+}
+
+.header3 {
+  @apply bg-[#7f985f] text-white font-bold p-2 rounded;
+}
+
+.paragraph {
+  @apply bg-[#F7FBDA] text-[#567a4a] text-sm p-2 rounded;
+}

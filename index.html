@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title class="text-[1.6rem] leading-[1.2] text-[#7f985f] font-bold">Vegetables</title>
+  <!-- Tailwind 輸出 -->
+  <link rel="stylesheet" href="./dist/output.css" />
+</head>
+<body class="bg-[#f0f8ca] text-[87%]">
+  <!-- 容器：置中 + 預留底部內距避免被 fixed footer 蓋住 -->
+  <div class="max-w-[940px] w-full mx-auto px-2 pb-16">
+
+    <!-- 上方：左標題 + 右按鈕 -->
+    <div class="flex items-center justify-between pt-5 mb-3">
+      <h1 class="m-0 p-3 text-[1.6rem] leading-[1.2] text-[#7f985f]">Vegetables</h1>
+
+      <div class="flex gap-2">
+        <button
+          class="px-3.5 py-1.5 rounded border border-[#7f985f] bg-[#f0f8ca] text-[#567a4a] hover:bg-[#7f985f] hover:text-[#f0f8ca] transition">
+          LOGIN
+        </button>
+        <button
+          class="px-3.5 py-1.5 rounded border border-[#7f985f] bg-[#f0f8ca] text-[#567a4a] hover:bg-[#7f985f] hover:text-[#f0f8ca] transition">
+          JOIN
+        </button>
+      </div>
+    </div>
+
+    <!-- 導覽列 -->
+    <nav class="bg-[#7f985f] rounded-md mb-5 w-full">
+      <ul class="flex flex-wrap items-center gap-0 m-0 p-0">
+        <li><a class="inline-block py-2 px-4 text-white font-semibold hover:bg-[#96be96] hover:text-[#f0f0f0]" href="#">Home</a></li>
+        <li><a class="inline-block py-2 px-4 text-white font-semibold hover:bg-[#96be96] hover:text-[#f0f0f0]" href="#">About Us</a></li>
+        <li><a class="inline-block py-2 px-4 text-white font-semibold hover:bg-[#96be96] hover:text-[#f0f0f0]" href="#">Vegetables</a></li>
+        <li><a class="inline-block py-2 px-4 text-white font-semibold hover:bg-[#96be96] hover:text-[#f0f0f0]" href="#">Online</a></li>
+        <li><a class="inline-block py-2 px-4 text-white font-semibold hover:bg-[#96be96] hover:text-[#f0f0f0]" href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero 圖 -->
+    <div class="w-full">
+      <img src="img_main_pumpkin.png" alt="pumpkin"
+           class="block w-full h-auto" />
+    </div>
+
+    <!-- 兩欄區塊（手機一欄、md 以上二欄） -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 py-2">
+
+      <!-- 左：Vegetables + 三張小圖 -->
+      <section>
+        <h3 class="mt-5 py-2 pl-3 text-white bg-[#7f985f] rounded">Vegetables</h3>
+
+        <div class="grid grid-cols-3 gap-2 mt-2">
+          <img src="img_vegetables_carrot.png" alt="carrot" class="w-full h-28 object-cover rounded">
+          <img src="img_vegetables_corn.png"   alt="corn"   class="w-full h-28 object-cover rounded">
+          <img src="img_vegetables_pepper.png" alt="pepper" class="w-full h-28 object-cover rounded">
+        </div>
+      </section>
+
+      <!-- 右：Contact -->
+      <aside>
+        <h3 class="mt-5 py-2 pl-3 text-white bg-[#7f985f] rounded">Contact</h3>
+
+        <div class="bg-[#F7FBDA] text-[#567a4a] text-[0.60rem] p-3 rounded">
+          This is the sidebar. Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
+          incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+          laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit
+          esse cillum dolore eu.
+
+          <!-- 與內文同寬的分隔線 -->
+          <hr class="border-t-2 border-[#7f985f] my-2">
+
+          E-mail : Vegetables@aaabbbccc.com<br>
+          PHONE : 02-12345678
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 固定在底部的 footer -->
+  <footer class="fixed bottom-0 left-0 w-full bg-[#7f985f] text-white text-center p-3">
+    © 2014 – This is the footer.
+  </footer>
+</body>
+</html>

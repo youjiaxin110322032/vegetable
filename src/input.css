@@ -1,0 +1,12 @@
+/* src/input.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 這裡放你自己的元件樣式，會跟著 Tailwind 一起被編譯 */
+@layer components {
+  .btn {
+    @apply py-1.5 px-3.5 rounded border border-[#7f985f] text-[#567a4a] bg-[#f0f8ca]
+           hover:bg-[#7f985f] hover:text-[#f0f8ca] transition;
+  }
+}

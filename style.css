@@ -1,0 +1,40 @@
+
+@layer components {
+  html { @apply bg-[#f0f8ca] box-border; }
+  body { @apply m-0 text-[87%]; font-family: Tahoma, sans-serif; }
+
+  .container { @apply max-w-[940px] w-full px-2 mx-auto; }
+
+  .header-title { @apply m-0 p-3 text-[1.6rem] leading-[1.2] text-[#7f985f] font-extrabold; }
+  .header2, .header3 { @apply flex gap-2 mt-5 py-2 pl-3 text-white bg-[#7f985f] w-full rounded font-extrabold; }
+
+  .nav { @apply bg-[#7f985f] rounded-md mb-5 w-full; }
+  .nav-list { @apply flex flex-wrap items-center gap-0 m-0 p-0; }
+  .nav-list-item { @apply m-0 p-0; }
+  .nav-list-item-link { @apply inline-block py-2 px-4 text-white font-semibold; }
+  .nav-list-item-link:hover { @apply bg-[#96be96] text-[#f0f0f0]; }
+
+  .gallery img { @apply block w-full h-auto p-0 mx-auto; }
+
+  /* 主要兩欄 */
+  .content-area { @apply grid md:grid-cols-2 gap-5 py-2; } /* 小螢幕一欄、md 以上兩欄 */
+
+  .main-area { @apply m-0; }
+  .sidebar { @apply box-border; } /* 宽度由 grid 控制 */
+
+  /* 左下三張圖 */
+  .vegetables-images { @apply grid grid-cols-3 gap-2 mt-2 w-full; }
+  .vegetables-images img { @apply w-full h-28 object-cover rounded; }
+
+  .paragraph { @apply bg-[#F7FBDA] text-[#567a4a] text-[0.6rem] p-3 rounded; }
+  .divider { @apply border-t-2 border-[#7f985f] my-2 w-full; }
+
+  /* 右上按鈕（跟 h1 同列靠右） */
+  .header-top { @apply flex items-center justify-between pt-5 mb-3; }
+  .top-right-buttons { @apply flex gap-2; }
+  .top-right-buttons button { @apply px-3.5 py-1.5 rounded border border-[#7f985f] text-[#567a4a] bg-[#f0f8ca] hover:bg-[#7f985f] hover:text-[#f0f8ca]; }
+
+  /* 固定 footer，避免遮住內容要預留內距 */
+  .footer { @apply fixed bottom-0 left-0 w-full text-center text-white bg-[#7f985f] p-3; }
+  .page-padding-bottom { @apply pb-16; } /* 套在最外層容器，避免被 footer 蓋到 */
+}
